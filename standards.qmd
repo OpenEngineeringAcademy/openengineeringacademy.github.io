@@ -1,0 +1,28 @@
+---
+title: Learning and assessment standards
+---
+
+A course is a coherent set of measurable learning outcomes, lessons, exercises and assessments. Programmes combine courses using a prerequisite graph rather than duplicating foundational material.
+
+| Level | Competence | Promotion gate |
+|---|---|---|
+| 100 | Foundations | Concept test and oral explanation |
+| 200 | Mechanism | Derive or explain governing models |
+| 300 | Reconstruction | Build a minimal independent implementation |
+| 400 | Verification | Benchmarks, conservation, convergence or regression evidence |
+| 500 | Interpretation | Explain evidence, results and limitations |
+| 600 | Design and critique | Compare alternatives and defend decisions |
+| 700 | Technical defence | Whiteboard explanation and follow-up questions |
+| 800 | Independent mastery | Capstone and viva |
+
+## Assessment
+
+Default proposed rubric: concepts 20%, derivations 15%, implementation 25%, verification 20%, oral defence 20%. Pass at 80% overall, with practical and oral gates passed independently. Adapt the rubric when justified by outcomes; publish the change.
+
+## Publication states
+
+Planned → Draft → Technical review → Published. Independent learner mastery is a separate record. Passing software tests alone does not establish physical validation or human mastery.
+
+## Course requirements
+
+Every publishable course needs prerequisites, outcomes, references, worked examples, exercises, a verification task where relevant, assessment and solutions/rubric, known limitations and a dated review record. AI-assisted material must be disclosed and checked by a competent human.

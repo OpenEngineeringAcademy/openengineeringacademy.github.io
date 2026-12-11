@@ -1,0 +1,18 @@
+---
+title: About the academy
+---
+
+The academy is a free-to-access independent educational project, not a university or accredited degree provider. It aims to help learners connect engineering fundamentals to computational practice.
+
+## Principles
+
+- Original explanations with cited authoritative references.
+- Explicit assumptions, units and model limitations.
+- Practical reconstruction and independent assessments.
+- Distinguish software tests, numerical verification and physical validation.
+- Transparent AI assistance and human review status.
+- Respect third-party licences, privacy and confidentiality.
+
+## Participation
+
+Corrections, reproducible examples and constructive technical review are welcome through the public repository. Draft material may contain errors and should not be used as a substitute for professional engineering judgement.

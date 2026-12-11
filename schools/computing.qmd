@@ -1,0 +1,7 @@
+---
+title: Scientific Computing
+---
+
+Planned language pathways: Python, modern Fortran, C++, Go, JavaScript/TypeScript and Modelica. Additional topics include Git, packaging, testing, debugging, Docker, CI, floating-point error, algorithms, profiling and software architecture.
+
+Initial pilot: [COMP-101](../courses/comp-101.qmd).

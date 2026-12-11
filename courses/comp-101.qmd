@@ -1,0 +1,20 @@
+---
+title: "COMP-101 — Scientific Python for Engineers"
+---
+
+**Status:** Planned syllabus; no published lessons or assessment yet.
+
+**Entry requirements:** elementary algebra; no prior Python required.
+
+## Outcomes
+
+Write small engineering programs, use arrays and functions, plot and interpret results, check units, solve simple ODEs, and test reproducible workflows.
+
+## Proposed sequence
+
+1. Environment, expressions and data types.
+2. Functions, arrays and numerical calculations.
+3. Data, plots and units.
+4. Numerical integration and ODEs.
+5. Testing, debugging and reproducibility.
+6. Independent engineering mini-project.

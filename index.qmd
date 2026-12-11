@@ -1,0 +1,47 @@
+---
+title: "Learn. Derive. Build. Verify."
+page-layout: full
+toc: false
+---
+
+**Open Engineering Academy** is an independent open education initiative connecting engineering theory with numerical methods, scientific software and reproducible research.
+
+::: {.callout-note}
+## Development preview
+The curriculum is being established. Listed courses are planned unless explicitly marked otherwise. No accredited degrees or credentials are offered.
+:::
+
+## Explore the schools
+
+::: {.academy-grid}
+::: {.academy-tile}
+### [Engineering Foundations](schools/foundations.qmd)
+Mathematics, mechanics, thermodynamics, controls and numerical methods.
+:::
+::: {.academy-tile}
+### [Scientific Computing](schools/computing.qmd)
+Programming, algorithms, testing and reproducible software.
+:::
+::: {.academy-tile}
+### [Simulation & CAE](schools/simulation.qmd)
+CFD, FEA, multiphysics and engineering modelling tools.
+:::
+::: {.academy-tile}
+### [Engineering Specialisations](schools/engineering.qmd)
+Energy, mechanical, electrical and data-driven engineering.
+:::
+::: {.academy-tile}
+### [Research & Verification](schools/research.qmd)
+Experiments, uncertainty, numerical verification and validation.
+:::
+::: {.academy-tile}
+### [Applied Project Studios](schools/studios.qmd)
+Reconstruction and critique of computational engineering projects.
+:::
+:::
+
+## Begin with a foundation
+
+Explore the [curriculum catalogue](curriculum.qmd) and [learning standards](standards.qmd). Our first planned courses cover control engineering, numerical heat transfer and scientific Python.
+
+The long-term objective is independent competence: explain the mechanism, derive the model, implement a solution, verify it, and defend its limitations.

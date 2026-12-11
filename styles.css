@@ -1,0 +1,6 @@
+.academy-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1.5rem 0;}
+.academy-tile {border:1px solid #d5dfe5;border-radius:8px;padding:1.2rem;background:#f7fafb;color:#203746;}
+.academy-tile h3 {margin-top:0;font-size:1.2rem;}
+.academy-tile a {color:#18536b;}
+.navbar {background:#173449;}
+.navbar .navbar-brand,.navbar .nav-link {color:#fff;}

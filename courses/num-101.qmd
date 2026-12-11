@@ -1,0 +1,19 @@
+---
+title: "NUM-101 — Numerical Heat Transfer from First Principles"
+---
+
+**Status:** Planned syllabus; no published lessons or assessment yet.
+
+**Entry requirements:** calculus, elementary linear algebra, heat transfer and basic programming.
+
+## Outcomes
+
+Derive a conduction model, discretise boundary and initial conditions, explain numerical stability, check convergence and compare with an analytical reference.
+
+## Proposed sequence
+
+1. Heat equation and boundary conditions.
+2. Steady finite differences.
+3. Transient integration and stability.
+4. Error, conservation and grid refinement.
+5. Analytical benchmark and independent reconstruction.

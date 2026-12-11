@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - schools/*.qmd
+    - courses/*.qmd
+website:
+  title: "Open Engineering Academy"
+  description: "Learn. Derive. Build. Verify."
+  site-url: https://openengineeringacademy.github.io
+  repo-url: https://github.com/OpenEngineeringAcademy/openengineeringacademy.github.io
+  repo-actions: [issue]
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: curriculum.qmd
+        text: Curriculum
+      - text: Schools
+        menu:
+          - schools/foundations.qmd
+          - schools/computing.qmd
+          - schools/simulation.qmd
+          - schools/engineering.qmd
+          - schools/research.qmd
+          - schools/studios.qmd
+      - href: standards.qmd
+        text: Learning standards
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/OpenEngineeringAcademy
+  page-footer:
+    left: "Independent open education initiative"
+    right: "Development preview · No academic accreditation"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+execute:
+  enabled: false

@@ -1,0 +1,7 @@
+---
+title: Applied Project Studios
+---
+
+Studios are planned around public or independently reconstructed computational case studies: gas-turbine cycles, hydrogen optimisation, spectral radiation, power systems, building thermal modelling, battery thermal models, Bayesian inference, fluid data assimilation and structural mechanics.
+
+Each studio will reference a specific accessible source release, identify assumptions and contribution boundaries, and include a clean-room reconstruction exercise. Confidential employer data and private learning records are excluded.

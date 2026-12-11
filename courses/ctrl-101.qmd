@@ -1,0 +1,20 @@
+---
+title: "CTRL-101 — Fundamentals of Engineering Control Systems"
+---
+
+**Status:** Planned syllabus; no published lessons or assessment yet.
+
+**Entry requirements:** algebra, elementary calculus and basic differential equations.
+
+## Outcomes
+
+Explain feedback, derive a first-order plant model, compare P/PI/PID, interpret step response and stability, and test a controller on a thermal system.
+
+## Proposed sequence
+
+1. Open-loop and closed-loop systems.
+2. First-order dynamics and transfer functions.
+3. Step response, error and disturbance rejection.
+4. P, PI and PID control.
+5. Stability, saturation and practical tuning.
+6. Independent Python thermal-control laboratory and oral defence.

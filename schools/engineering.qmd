@@ -1,0 +1,5 @@
+---
+title: Engineering Specialisations
+---
+
+Planned pathways include thermal-fluid engineering, gas turbines, advanced power cycles, storage, hydrogen and Power-to-X, power systems, buildings and HVAC, thermal radiation, industrial energy management, computational mechanics and data-driven engineering.

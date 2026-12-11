@@ -1,0 +1,22 @@
+---
+title: Curriculum catalogue
+---
+
+This is a planning catalogue, not a claim that courses are already available. The [learning standards](standards.qmd) define progression.
+
+| Course ID | Pilot course | Status |
+|---|---|---|
+| CTRL-101 | [Fundamentals of Engineering Control Systems](courses/ctrl-101.qmd) | Planned |
+| NUM-101 | [Numerical Heat Transfer from First Principles](courses/num-101.qmd) | Planned |
+| COMP-101 | [Scientific Python for Engineers](courses/comp-101.qmd) | Planned |
+
+## Schools and planned pathways
+
+- [Engineering Foundations](schools/foundations.qmd)
+- [Scientific Computing](schools/computing.qmd)
+- [Simulation & CAE](schools/simulation.qmd)
+- [Engineering Specialisations](schools/engineering.qmd)
+- [Research & Verification](schools/research.qmd)
+- [Applied Project Studios](schools/studios.qmd)
+
+Proposed dependency sequence: mathematics and basic physics → numerical methods and statistics → engineering models and software → independent reconstruction → verification → critique and technical defence. A diagnostic entry assessment may identify prerequisites already mastered.

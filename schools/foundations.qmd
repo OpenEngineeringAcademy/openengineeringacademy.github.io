@@ -1,0 +1,7 @@
+---
+title: Engineering Foundations
+---
+
+Planned course families: mathematics (calculus, linear algebra, differential equations), thermodynamics, fluid mechanics, heat transfer, solid mechanics, electrical engineering, numerical methods, control systems, probability and optimisation.
+
+Initial pilots: [CTRL-101](../courses/ctrl-101.qmd) and [NUM-101](../courses/num-101.qmd).

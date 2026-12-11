@@ -1,0 +1,7 @@
+---
+title: Research & Verification
+---
+
+Planned topics: research design, literature review, measurement, uncertainty, sensitivity, numerical verification, model validation, software testing, research ethics and reproducibility.
+
+The academy distinguishes code correctness, numerical error, model-form limitations and comparison with independent physical data.

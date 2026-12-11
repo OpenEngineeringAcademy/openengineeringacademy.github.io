@@ -1,0 +1,7 @@
+---
+title: Simulation & CAE
+---
+
+Planned pathways: ANSYS Fluent, Mechanical and meshing, COMSOL, HyperMesh, IDA ICE, LEAP, Siemens NX, LabVIEW/NI-DAQ, OpenModelica/FMI, PyPSA, Pyomo/HiGHS, OSeMOSYS, HOMER Pro, PSCAD and Unreal Engine.
+
+Teach physics, discretisation, workflow, convergence, interpretation and limitations together. Commercial software requires lawful access; open alternatives may be used for independent exercises.
